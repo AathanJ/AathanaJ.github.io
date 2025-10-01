@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Aathan J — Portfolio</title>
+  <meta name="description" content="Portfolio of Aathan J, Electronics and Communication Engineer" />
+  <style>
+    /* ---------- Root Variables ---------- */
+    :root {
+      --bg: #0f172a; /* Dark navy */
+      --card: rgba(255, 255, 255, 0.05); /* Glass */
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --brand: #3b82f6; /* Blue */
+      --brand-2: #06b6d4; /* Cyan */
+      --radius: 16px;
+      --shadow: 0 8px 25px rgba(0,0,0,0.4);
+      --maxw: 1100px;
+    }
+
+    /* ---------- Global ---------- */
+    *,*::before,*::after{box-sizing:border-box;}
+    html,body{
+      margin:0;
+      padding:0;
+      font-family: 'Segoe UI', Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      scroll-behavior:smooth;
+    }
+
+    a{color:inherit;text-decoration:none;transition:.3s;}
+    a:hover{color:var(--brand);}
+
+    .container{
+      width:min(100% - 2rem,var(--maxw));
+      margin-inline:auto;
+    }
+
+    /* ---------- Header ---------- */
+    header{
+      position:sticky;
+      top:0;
+      z-index:100;
+      background:rgba(15,23,42,0.85);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+    .nav{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      padding:1rem 0;
+    }
+    .nav ul{
+      list-style:none;
+      display:flex;
+      gap:1.2rem;
+      margin:0;
+      padding:0;
+    }
+    .nav .cta{
+      background:linear-gradient(135deg,var(--brand),var(--brand-2));
+      padding:.6rem 1rem;
+      border-radius:999px;
+      color:#fff;
+      font-weight:600;
+      box-shadow: var(--shadow);
+    }
+
+    /* ---------- Sections ---------- */
+    section{padding:4rem 0;}
+    h1,h2,h3{margin:.5rem 0;}
+    h2{
+      font-size:1.8rem;
+      font-weight:700;
+      background:linear-gradient(135deg,var(--brand),var(--brand-2));
+      -webkit-background-clip:text;
+      color:transparent;
+    }
+
+    /* ---------- Tiles (Glass Cards) ---------- */
+    .tile{
+      background: var(--card);
+      backdrop-filter: blur(14px);
+      padding:1.5rem;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      transition: all .3s ease;
+    }
+    .tile:hover{
+      transform: translateY(-6px);
+      box-shadow:0 15px 35px rgba(0,0,0,.55);
+    }
+
+    /* ---------- Grid ---------- */
+    .grid{display:grid;gap:1.5rem;}
+    .grid.cols-2{grid-template-columns:repeat(2,1fr);}
+    .grid.cols-3{grid-template-columns:repeat(3,1fr);}
+    @media(max-width:900px){
+      .grid.cols-2,.grid.cols-3{grid-template-columns:1fr;}
+    }
+
+    /* ---------- Profile Image ---------- */
+    .profile-img{
+      width:160px;
+      height:160px;
+      border-radius:50%;
+      object-fit:cover;
+      border:3px solid var(--brand);
+      box-shadow:0 0 25px rgba(59,130,246,0.6);
+      margin-bottom:1rem;
+      transition:.4s;
+    }
+    .profile-img:hover{
+      transform: scale(1.05);
+      box-shadow:0 0 35px rgba(6,182,212,.8);
+    }
+
+    /* ---------- Footer ---------- */
+    footer{
+      padding:2rem 0;
+      color:var(--muted);
+      text-align:center;
+      font-size:.9rem;
+    }
+
+    /* ---------- Form ---------- */
+    input,textarea{
+      width:100%;
+      margin:.6rem 0;
+      padding:.9rem;
+      border-radius:10px;
+      border:1px solid rgba(255,255,255,0.15);
+      background: rgba(15,23,42,0.7);
+      color:var(--text);
+      font-size:1rem;
+      transition:.3s;
+    }
+    input:focus,textarea:focus{
+      outline:none;
+      border-color: var(--brand-2);
+      box-shadow:0 0 10px var(--brand-2);
+    }
+
+    button{
+      padding:.9rem 1.4rem;
+      border:none;
+      border-radius:10px;
+      background:linear-gradient(135deg,var(--brand),var(--brand-2));
+      color:#fff;
+      font-weight:600;
+      cursor:pointer;
+      transition:.3s;
+      box-shadow:0 4px 15px rgba(6,182,212,.4);
+    }
+    button:hover{
+      transform:scale(1.05);
+      box-shadow:0 6px 25px rgba(59,130,246,.5);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <span><strong>Aathan J</strong></span>
+      <nav>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#contact" class="cta">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- ABOUT -->
+    <section id="about">
+      <h2>About Me</h2>
+      <div class="tile" style="text-align:center;">
+        <img src="Aathan J photo.jpg" alt="Profile photo" class="profile-img">
+        <h1>Hi, I’m <span style="color:var(--brand)">Aathan J</span></h1>
+        <h3>Electronics and Communication Engineer</h3>
+        <p>An enthusiastic professional aiming for a challenging role in a forward-thinking organization where I can leverage my engineering skills, drive innovative projects, and foster my professional growth.</p>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education">
+      <h2>Education</h2>
+      <div class="grid cols-2">
+        <div class="tile">
+          <h3>Ramco Institute of Technology</h3>
+          <p>B.E. Electronics and Communication Engineering (2022 - 2026)</p>
+          <p>CGPA: 7.63 (up to VI Sem)</p>
+        </div>
+        <div class="tile">
+          <h3>Nadar Higher Secondary School</h3>
+          <p>HSC: 84.6% (2021 - 2022)</p>
+          <p>SSLC: 90.4% (2019 - 2020)</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="tile">
+        <h3>Smart Plant Monitoring System using IoT</h3>
+        <p>Developed a C program–based data monitoring system interfacing with ESP8266 for real-time agricultural monitoring.</p>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills">
+      <h2>Technical Skills</h2>
+      <div class="grid cols-3">
+        <div class="tile">
+          <h3>Programming</h3>
+          <p>Python, Verilog, C, HTML, CSS</p>
+        </div>
+        <div class="tile">
+          <h3>Software & Tools</h3>
+          <p>Xilinx Vivado, Cadence Virtuoso, Arduino IDE, MATLAB</p>
+        </div>
+        <div class="tile">
+          <h3>Electronics</h3>
+          <p>Digital Circuit Design, Microcontrollers (Arduino, ESP8266)</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <h2>Contact</h2>
+      <div class="grid cols-2">
+        <div class="tile">
+          <p>📧 <a href="mailto:aathanjothi@gmail.com">aathanjothi@gmail.com</a></p>
+          <p>📱 <a href="tel:+918668133351">+91 86681 33351</a></p>
+          <p>🔗 <a href="https://www.linkedin.com" target="_blank">LinkedIn</a></p>
+          <p>💻 <a href="https://github.com" target="_blank">GitHub</a></p>
+        </div>
+        <form class="tile" action="https://formspree.io/f/your-id" method="POST">
+          <h3>Quick Message</h3>
+          <input type="text" name="name" placeholder="Your Name" required>
+          <input type="email" name="email" placeholder="Your Email" required>
+          <textarea name="message" rows="4" placeholder="Your Message" required></textarea>
+          <button type="submit">Send Message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="y"></span> Aathan J. All rights reserved.</p>
+  </footer>
+
+  <script>document.getElementById('y').textContent=new Date().getFullYear();</script>
+</body>
+</html>
